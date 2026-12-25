@@ -1,6 +1,6 @@
 # Sprint 9 — Urban Routes Automation Evaluation
 
-## Evaluation Result
+## Original Evaluation Result
 
 **Status:** Approved with observations  
 **Automated tests:** 8  
@@ -22,16 +22,28 @@ The project successfully implemented an automated test suite for the Urban Route
 - Included performance logging and test teardown.
 - Organized test data in `data.py`.
 
-### Observations
+## Original Observations and Improvements
 
-- The `credit_card_option` locator uses an absolute XPath. A more maintainable relative XPath was recommended.
-- The `helpers.py` file should preserve the required initial comment and original final newline formatting.
+The initial evaluation identified the following areas for improvement:
+
+- The `credit_card_option` locator used an absolute XPath. It was updated to a relative XPath for better maintainability.
+- The `helpers.py` file required the initial `# no modificar` comment and proper final newline formatting. These adjustments were applied.
+
+## Final Verification
+
+After implementing the recommended changes, the automated test suite was executed again.
+
+- **Test scenarios executed:** 8
+- **Passed:** 8
+- **Failed:** 0
+
+All eight automated test scenarios passed successfully after the updates.
 
 ## Conclusion
 
-The project received an approved evaluation with observations. All eight automated tests passed successfully.
+The project received an approved evaluation with observations. The recommended improvements were implemented, and the updated version successfully passed all eight automated test scenarios.
 
-The feedback confirmed the correct implementation of the POM architecture, reusable functions, explicit waits, and independent test scenarios.
+The project demonstrates the use of POM architecture, reusable functions, explicit waits, and independent automated test scenarios.
 
 **Author:** Jair Rafael Lemus Hernández  
 **Project:** Urban Routes Automation
