@@ -1,10 +1,14 @@
 
-def retrieve_phone_code(driver) -> str:
-    """Recupera el código de confirmación telefónica desde los registros de Chrome."""
+# no modificar
 
-    import json
-    import time
-    from selenium.common import WebDriverException
+import json
+import time
+
+from selenium.common import WebDriverException
+
+
+def retrieve_phone_code(driver) -> str:
+    """Retrieve the phone confirmation code from Chrome performance logs."""
 
     for attempt in range(10):
         try:
@@ -39,7 +43,6 @@ def retrieve_phone_code(driver) -> str:
         time.sleep(1)
 
     raise Exception(
-        "No se encontró el código de confirmación del teléfono "
-        "después de 10 intentos."
+        "Phone confirmation code was not found "
+        "after 10 attempts."
     )
-
