@@ -1,6 +1,4 @@
 
-
-
 import os
 
 # Configure the active test server using an environment variable.
