@@ -41,8 +41,6 @@ The test suite includes eight independent automated scenarios:
 
 - Python 3.10 or later.
 - Google Chrome.
-- Selenium WebDriver.
-- pytest.
 - An active Urban Routes test environment.
 
 ## Installation
@@ -89,11 +87,11 @@ The project demonstrates:
 
 ## Execution Results
 
-- **Test scenarios executed:** 8
-- **Passed:** 8
-- **Failed:** 0
+- **Test scenarios included:** 8
 
 The project received positive evaluation feedback for its test implementation, Page Object Model structure, and use of explicit waits.
+
+The updated version should be executed again to confirm the current test results.
 
 ## Author
 
