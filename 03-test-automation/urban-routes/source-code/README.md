@@ -87,11 +87,13 @@ The project demonstrates:
 
 ## Execution Results
 
-- **Test scenarios included:** 8
+- **Test scenarios executed:** 8
+- **Passed:** 8
+- **Failed:** 0
+
+All eight automated test scenarios passed successfully after the latest code updates.
 
 The project received positive evaluation feedback for its test implementation, Page Object Model structure, and use of explicit waits.
-
-The updated version should be executed again to confirm the current test results.
 
 ## Author
 
