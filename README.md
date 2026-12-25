@@ -89,4 +89,9 @@ This portfolio contains selected practical projects and testing evidence develop
 
 Each project is presented with its objectives, testing activities, tools, and available supporting documentation.
 
+## Contact
+
+- **GitHub:** [belmontxx999-ux](https://github.com/belmontxx999-ux)
+- **LinkedIn:** [Jair Rafael Lemus Hernandez](https://www.linkedin.com/in/jair-rafael-lemus-hernandez-924778372/)
+
 **Thank you for visiting my portfolio!**
