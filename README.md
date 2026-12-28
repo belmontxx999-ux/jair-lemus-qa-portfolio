@@ -81,6 +81,15 @@ Practised querying data and using command-line tools as part of QA activities.
 - Spanish: Native
 - English: B2 — Upper-intermediate
 
+
+## Certification
+
+**TripleTen — QA Engineer Program**  
+Certificate of Completion · December 28, 2026  
+Certificate ID: `202601QAES0004812`
+
+The program covered test design, web, API and mobile application testing, database fundamentals, test automation, and a final project.
+
 ## About This Portfolio
 
 The projects presented here reflect practical QA work completed through project-based training and exercises. Descriptions focus on the activities and tools used; specific test totals or pass rates are not stated unless supported by recorded execution evidence.
