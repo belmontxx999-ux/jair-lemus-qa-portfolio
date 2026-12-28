@@ -1,97 +1,94 @@
 # Jair Lemus | QA Engineering Portfolio
 
-**Junior QA Engineer | Manual Testing | API Testing | Test Automation**
+**QA Engineer | Manual Testing | API Testing | Web Testing | Test Automation**
 
-Welcome to my QA Engineering portfolio! I am an aspiring QA Engineer with practical training in software testing, focused on identifying defects, validating application functionality, and improving software quality.
+I'm a QA Engineer based in Mexico with hands-on project experience in manual, functional, regression, exploratory, API, and browser testing. My work focuses on validating application behaviour, identifying defects, documenting reproducible findings, and checking that software behaves as expected.
 
-I have developed hands-on experience through practical projects involving manual testing, API testing, test design, and test automation.
+This repository presents selected practical QA work and testing activities.
 
 ## Technical Skills
 
-- **Testing:** Manual Testing, Functional Testing, Regression Testing, Exploratory Testing, API Testing.
-- **Test Design:** Test Cases, Checklists, Equivalence Partitioning, Boundary Value Analysis, Bug Reporting.
-- **Automation:** Python, Selenium WebDriver, pytest, Page Object Model.
-- **API Tools:** Postman, REST API, JSON, HTTP.
-- **Databases:** SQL fundamentals.
-- **Project Management:** Jira, Agile, Scrum.
-- **Development Tools:** Git, GitHub, Chrome DevTools.
+- **Manual Testing:** Functional, regression, smoke, exploratory, positive, negative, and boundary testing.
+- **Test Design:** Test cases, checklists, equivalence partitioning, boundary value analysis, and retesting.
+- **API Testing:** Postman, REST endpoints, HTTP methods, JSON payloads, and response/status-code validation.
+- **Test Automation:** Python, Selenium WebDriver, pytest, and Page Object Model.
+- **Databases:** SQL fundamentals and data validation.
+- **Defect Management:** Jira, Azure DevOps / TFS, reproducible bug reports, expected vs. actual results, and evidence.
+- **Debugging & Version Control:** Chrome DevTools, Git, and GitHub.
+- **Localization Testing:** Latin American Spanish UI text, terminology, truncation, spelling, and regional formats.
 
-## QA Projects
+## Selected QA Projects
 
-### 1. Urban Routes — Functional Testing & Test Design
+### 1. Urban Routes — Functional & Cross-Browser Testing
 
-Manual testing project focused on validating application functionality and user flows.
+Tested application workflows and interface behaviour.
 
-**Activities:**
-- Designed test cases and checklists.
-- Applied equivalence partitioning and boundary value analysis.
-- Tested booking functionality, payment methods, and form validation.
-- Documented defects and test results.
+**Activities**
+- Designed and executed test cases and checklists.
+- Applied positive, negative, and boundary scenarios.
+- Documented defects with reproducible steps and evidence.
+- Checked application behaviour in Chrome and Microsoft Edge.
 
-**Tools:** Test design techniques, Jira, Chrome DevTools.
+**Tools:** Manual testing, test design techniques, Jira, Chrome DevTools.
 
 ### 2. Urban Grocers — API Testing
 
-API testing project focused on validating the kit creation functionality.
+Validated API behaviour for application requests.
 
-**Activities:**
-- Designed nine positive and negative test scenarios.
+**Activities**
+- Designed positive and negative API test scenarios.
 - Validated request parameters and JSON responses.
-- Tested input boundaries, missing parameters, and invalid data types.
-- Checked expected HTTP response codes.
+- Checked boundary values, missing parameters, and invalid data types.
+- Compared actual HTTP responses with expected behaviour.
 
-**Tools:** Python, Requests, pytest, REST API, JSON.
+**Tools:** Postman, REST API, JSON, HTTP methods, Python/Requests and pytest exercises.
 
 ### 3. Urban Routes — Test Automation
 
-Automation project using Python and Selenium WebDriver.
+Worked on UI automation using Python and Selenium WebDriver.
 
-**Activities:**
-- Implemented automated UI tests.
-- Used the Page Object Model design pattern.
-- Organized test logic and page interactions.
-- Executed the automated test suite.
-
-**Verified result:** 8 automated tests passed.
+**Activities**
+- Built and organized automated test steps.
+- Used the Page Object Model to structure page interactions.
+- Practised test execution, failure analysis, and debugging.
 
 **Tools:** Python, Selenium WebDriver, pytest, Page Object Model.
 
-### 4. Urban.Lunch — Mobile Application Testing
+### 4. Urban.Lunch — Application Testing
 
-Manual testing project focused on validating the functionality and user experience of a mobile application.
+Performed functional checks of application behaviour using a structured checklist.
 
-**Activities:**
-- Prepared a structured testing checklist.
-- Executed functional checks.
-- Documented failed checks and defects.
+**Activities**
+- Prepared and executed testing checklists.
+- Recorded observed behaviour and failed checks.
+- Documented findings and supporting evidence.
 
-**Tools:** Manual Testing, Checklists, Jira.
+**Tools:** Manual testing, checklists, Jira.
 
 ### 5. SQL & Command Line — Technical Exercises
 
-Practical exercises focused on database queries and command-line operations.
+Practised querying data and using command-line tools as part of QA activities.
 
-**Activities:**
-- Practiced SQL queries and data retrieval.
-- Used command-line tools to navigate and work with files.
-- Practiced basic log analysis.
+**Activities**
+- Used SQL queries to retrieve and inspect records.
+- Practised command-line navigation and file operations.
+- Worked through technical exercises related to QA workflows.
 
-**Tools:** SQL, Command Line.
+**Tools:** SQL, command line, PowerShell.
 
 ## Languages
 
-- Spanish: Native.
-- English: B2 — Upper-Intermediate.
+- Spanish: Native
+- English: B2 — Upper-intermediate
 
 ## About This Portfolio
 
-This portfolio contains selected practical projects and testing evidence developed during my QA Engineer training.
-
-Each project is presented with its objectives, testing activities, tools, and available supporting documentation.
+The projects presented here reflect practical QA work completed through project-based training and exercises. Descriptions focus on the activities and tools used; specific test totals or pass rates are not stated unless supported by recorded execution evidence.
 
 ## Contact
 
 - **GitHub:** [belmontxx999-ux](https://github.com/belmontxx999-ux)
 - **LinkedIn:** [Jair Rafael Lemus Hernandez](https://www.linkedin.com/in/jair-rafael-lemus-hernandez-924778372/)
+- **Email:** [belmontxx999@gmail.com](mailto:belmontxx999@gmail.com)
 
-**Thank you for visiting my portfolio!**
+**Thank you for reviewing my QA work.**
